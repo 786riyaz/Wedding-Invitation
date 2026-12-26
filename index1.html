@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Misba weds Abdul Khalik | 10 January 2027</title>
+<meta property="og:title" content="Misba weds Abdul Khalik">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://YOURUSERNAME.github.io/misba-wedding/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:description" content="Wedding invitation, Sunday 10 January 2027">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#6b1826;--paper:#fbf9f5;--silver:#bfb9b2;--red:#b3141d;--gold:#c9a24a;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#4a0f1a;font:17px/1.6 "Gentium Book Plus",Georgia,serif;color:var(--ink);padding:16px 10px}
+main{max-width:620px;margin:auto;background:var(--paper);text-align:center;box-shadow:0 10px 40px #0006}
+.lace{height:110px;display:grid;place-items:center;background:radial-gradient(circle,transparent 5px,var(--silver) 6px 7px,transparent 8px) 0 0/26px 26px,#ebe8e3}
+.rose{width:92px;height:92px;border-radius:50%;background:var(--red);border:3px double var(--gold);outline:8px solid var(--paper);display:grid;place-items:center;color:var(--gold);font:30px "Great Vibes",cursive}
+section{margin:30px 10px;padding:6px 22px;border:solid var(--ink);border-width:0 3px;border-radius:44px/50%}
+h1,h2,.name{font-family:"Great Vibes",cursive;font-weight:400;line-height:1.3}
+h2{font-size:2.3rem}
+.name{font-size:clamp(2.3rem,11vw,3.4rem)}
+h3{font-size:1.05rem;margin-top:18px}
+#guest{margin:24px 18px 0;padding:12px;border-block:1px solid var(--ink)}
+#guest strong{display:block;font-size:1.6rem;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;margin-top:8px}
+.two div+div{border-left:1px solid var(--ink)}
+ul{list-style:none;font-size:.9rem}
+li{margin-bottom:5px}
+a{display:inline-block;margin:10px 4px 0;padding:8px 18px;border:1px solid var(--ink);border-radius:30px;color:var(--ink);text-decoration:none}
+a:focus-visible{outline:3px solid var(--gold)}
+footer{padding:24px 16px;background:#ebe8e3;font-size:.92rem}
+
+/* mobile */
+body{-webkit-text-size-adjust:100%;overflow-x:hidden;padding:max(12px,env(safe-area-inset-top)) 8px max(12px,env(safe-area-inset-bottom))}
+@media (max-width:480px){
+body{font-size:16px}
+section{margin:24px 6px;padding:4px 12px;border-width:0 2px;border-radius:26px/50%}
+h2{font-size:2rem}
+.two div{padding:0 4px}
+footer a{display:block;margin:10px 0 0}
+}
+a{min-height:44px;line-height:26px}
+/* animation */
+@media (prefers-reduced-motion:no-preference){
+.rose{animation:bloom 1.2s cubic-bezier(.2,.8,.3,1.3) both}
+#guest{animation:rise .9s .5s both}
+.js section,.js footer{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.js .show{opacity:1;transform:none}
+.name{display:inline-block}
+.js .show .name{animation:write 1.6s .3s both}
+.js .show .name~.name{animation-delay:1.1s}
+.petal{position:fixed;top:-20px;width:11px;height:15px;border-radius:80% 0;background:#d9606b;pointer-events:none;animation:fall linear 2 both}
+}
+@keyframes bloom{from{opacity:0;transform:scale(.3) rotate(-120deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+@keyframes write{from{clip-path:inset(-20% 100% -20% 0)}to{clip-path:inset(-20% -5% -20% 0)}}
+@keyframes fall{from{transform:translate(0,0) rotate(0)}to{transform:translate(60px,105vh) rotate(420deg)}}
+/* envelope cover */
+#cover{position:fixed;inset:0;z-index:5;display:grid;place-items:center;padding:16px;background:#4a0f1a;transition:opacity .6s .6s,visibility 0s 1.2s}
+#open{position:relative;display:block;width:min(100%,420px);height:340px;background:var(--paper);border:3px double var(--gold);border-radius:8px;color:var(--ink);font:inherit;cursor:pointer;perspective:800px}
+.flap{position:absolute;inset:0 0 auto;height:45%;background:#e9e3da;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s}
+.seal{position:absolute;top:45%;left:50%;translate:-50% -50%;width:76px;height:76px;border-radius:50%;background:var(--red);color:var(--gold);border:3px double var(--gold);font:26px/70px "Great Vibes",cursive;transition:scale .4s}
+.to,.tap{position:absolute;inset-inline:12px}
+.to{top:62%}.to strong{display:block;font-size:1.5rem;overflow-wrap:anywhere}
+.tap{bottom:14px;font-size:.9rem}
+#cover.open{opacity:0;visibility:hidden}
+.open .flap{transform:rotateX(180deg)}
+.open .seal{scale:0}
+.closed .rose,.closed #guest{animation-play-state:paused}
+#count{font-size:1.25rem;color:var(--red)}
+@media (prefers-reduced-motion:reduce){#cover,.flap,.seal{transition:none}}
+/* monogram stays on one line; cover grows with long names */
+.seal,.rose{white-space:nowrap}
+#open .seal{display:grid;place-items:center;width:84px;height:84px;top:153px;font-size:20px;line-height:1;padding-right:6px}
+.rose{font-size:24px;line-height:1;padding-right:6px}
+#open{height:auto;min-height:340px;padding:210px 12px 14px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.flap{height:153px}
+.to,.tap{position:static}
+.name{max-width:100%;font-size:clamp(2rem,10.5vw,3.4rem)}
+@media (max-width:600px){
+section{margin:0 18px;padding:24px 0;border:0;border-bottom:1px solid var(--ink);border-radius:0}
+section:last-of-type{border-bottom:0}
+h2{line-height:1.25;margin-bottom:8px;text-wrap:balance}
+ul li{margin-bottom:10px;line-height:1.4;text-wrap:balance}
+p,h3{text-wrap:pretty}
+}
+/* extra animations */
+@media (prefers-reduced-motion:no-preference){
+#open{animation:rise .9s both}
+#open .seal{animation:pulse 1.8s ease-in-out infinite}
+.tap{animation:blink 1.8s ease-in-out infinite}
+.js .show>:not(h1){animation:rise .7s calc(var(--i,0)*.15s) both}
+.js .show li{animation:slide .6s calc(var(--n)*.07s) both}
+.js .show h2::after{content:"";display:block;height:2px;width:90px;margin:2px auto 8px;background:var(--gold);animation:draw 1s .5s both}
+.js .show #count{animation:rise .7s .3s both,beat 1.6s 1.2s 3}
+.lace{animation:drift 12s linear infinite}
+a:active{transform:scale(.96)}
+}
+@keyframes pulse{50%{transform:scale(1.1);box-shadow:0 0 0 12px #c9a24a33}}
+@keyframes blink{50%{opacity:.45}}
+@keyframes slide{from{opacity:0;transform:translateX(-18px)}}
+@keyframes draw{from{width:0}}
+@keyframes beat{50%{transform:scale(1.12)}}
+@keyframes drift{to{background-position:52px 0}}
+</style>
+</head>
+<body>
+<noscript><style>#cover{display:none!important}</style></noscript>
+<div id="cover">
+<button id="open" type="button">
+<span class="flap"></span><span class="seal">M K</span>
+<span class="to">Dear<strong id="coverName">Family &amp; Friends</strong></span>
+<span class="tap">Tap to open your invitation</span>
+</button>
+</div>
+<main>
+<div class="lace"><div class="rose" aria-hidden="true">M K</div></div>
+
+<p id="guest">Dear<strong id="guestName">Family &amp; Friends</strong>you are warmly invited</p>
+
+<section>
+<h2>Wedding Ceremony</h2>
+<p>Assalamu Alaikum Wa-Rahmatullahi Wa-Barakatuhu<br>With best wishes from Grandparents<br>
+<b>LATE ANWAR HUSAIN &amp; LATE AMEENA BANU KHANJADA</b><br>with love &amp; duas from<br>
+<b>MUSTUFA KHAN &amp; RABIYA KHANJADA</b><br>would be overjoyed to have your well-wishes and kind appreciation as they celebrate the wedding ceremony of their beloved daughter.</p>
+</section>
+
+<section>
+<h1><span class="name">Misba Khanjada</span><br><small>Weds</small><br><span class="name">Abdul Khalik Pathan</span></h1>
+<p><b>(Beloved Son of Abdul Aziz &amp; Khurshida Banu Pathan)</b></p>
+<p>May their hearts remain united forever,<br>in this world and hereafter.</p>
+</section>
+
+<section>
+<h2>Programme</h2>
+<p><b>Sunday, 10 January 2027</b></p>
+<p id="count"></p>
+<div class="two">
+<div><b>Nikah</b><br>After Namaz-e-Isha</div>
+<div><b>Dinner</b><br>8:00 P.M. onwards</div>
+</div>
+<h3>Nikah &amp; Dinner Venue</h3>
+<p>Sodagar Farm, Nr. Sadani Dhabi Kenal Road, Vatva, Ahmedabad, Gujarat - 380028.</p>
+<a href="https://maps.app.goo.gl/m1yTeP13pUjMgEL38" target="_blank" rel="noopener">Open in Google Maps</a>
+</section>
+
+<section>
+<h2>With Best Compliments From</h2>
+<ul>
+<li>Marhum Mo. Yusuf Abbas Ali Khanjada (Pardada)</li>
+<li>Marhum Mo. Siraj Khan Mo. Yushuf Khanjada (Dada)</li>
+<li>Marhum Anwar Husain Mo. Yushuf Khanajada (Dada)</li>
+<li>Marhum Mehraj khan Siraj Khan Khanajada (Bade Abba)</li>
+<li>Aetbar Husain Anwar Husain Khanjada (Bade Abba)</li>
+<li>Mehboob Khan Anwar Husain Khanjada (Chacha)</li>
+<li>Wasim Khan Anwar Husain Khanjada (Chacha)</li>
+<li>Mo. Mohsin Mustufa Khan Khanjada (Bhai)</li>
+<li>Aman Aetbar Husain Khanjada (Bhai)</li>
+<li>Marhum Khurshida Ali Yusuf Ali Datre (Parnana)</li>
+<li>Marhum Yusuf Ali Khurshid Ali Datre (Bade Nana)</li>
+<li>Marhum Haji Shabbir Ahemad Khurshid Ali Datre (Nana)</li>
+<li>Marhum Abdul Gafur Khurshid Ali Datre (Nana)</li>
+<li>Fajale Rehman Sabdi (Bade Nana)</li>
+<li>Kasam Ali Khurshid Ali Datre (Nana)</li>
+<li>Mo. Ishaque Khurshid Ali Datre (Nana)</li>
+<li>Sufiyan Mehbub Khan Khanjada (Bhai)</li>
+<li>Armaan Wasim Khan Khanjada (Bhai)</li>
+</ul>
+<h3>To Our Beloved Family, Relatives &amp; Friends</h3>
+<p>Don't forget the wedding date! We would love to have you at our place. It's my Aunty &amp; Sister's wedding, and we're eagerly waiting to celebrate this special occasion with you. Your presence will make our celebration even more memorable!</p>
+<p><b>Haidar Ali, Hasnain, Alina, Kanij Fatema, Jannat, Umar, Hamza, Arhab</b></p>
+</section>
+
+<footer>
+<b>From: Mustufa Khanjada</b><br>
+6th Floor, House No. 608, Arkam Residency, Nr. Marzan Residency, In Front of Masjid-E-Quba, Sadani Dhabi Canal Road, Vatva, Ahmedabad - 382440.<br>
+<a href="tel:+917878003500">Mustufa Khan 78780 03500</a>
+<a href="tel:+918141850078">Mohsin Khan 81418 50078</a>
+</footer>
+</main>
+<script>
+// ?name=RiyazKhan_Pathan shows "RiyazKhan Pathan"
+const name = (new URLSearchParams(location.search).get('name') || '')
+  .replace(/[_\-]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60);
+if (name) ['guestName', 'coverName'].forEach(id => document.getElementById(id).textContent = name);
+
+// days to go, counted by the date in India
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+const days = Math.round((Date.parse('2027-01-10') - Date.parse(today)) / 86400000);
+document.getElementById('count').textContent =
+  days > 1 ? days + ' days to go' : days === 1 ? 'Tomorrow!' : days === 0 ? 'Today is the day!' : '';
+
+// everything below starts once the envelope is opened
+const main = document.querySelector('main');
+main.inert = true;
+document.documentElement.classList.add('closed');
+document.body.style.overflow = 'hidden';
+document.getElementById('open').addEventListener('click', () => {
+  document.getElementById('cover').classList.add('open');
+  document.documentElement.classList.remove('closed');
+  document.body.style.overflow = '';
+  main.inert = false;
+  setTimeout(start, 600);
+}, { once: true });
+
+// order in which lines appear
+document.querySelectorAll('section').forEach(sec =>
+  [...sec.children].forEach((el, i) => el.style.setProperty('--i', i)));
+document.querySelectorAll('li').forEach((li, n) => li.style.setProperty('--n', n));
+
+function start() {
+// reveal sections while scrolling
+if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const seen = new IntersectionObserver(list => list.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('show'); seen.unobserve(e.target); }
+  }), { threshold: 0.12 });
+  document.querySelectorAll('section, footer').forEach(el => seen.observe(el));
+}
+// a short shower of rose petals on opening
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  for (let i = 0; i < 14; i++) {
+    const p = document.createElement('i');
+    p.className = 'petal';
+    p.style.left = Math.random() * 95 + '%';
+    p.style.animationDuration = 4 + Math.random() * 4 + 's';
+    p.style.animationDelay = Math.random() * 3 + 's';
+    p.addEventListener('animationend', () => p.remove());
+    document.body.appendChild(p);
+  }
+}
+}
+</script>
+</body>
+</html>
